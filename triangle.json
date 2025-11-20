@@ -1,0 +1,36 @@
+{
+  "rules": {
+    "1": { "left": ["a", "b", "C"], "right": "c" },
+    "2": { "left": ["a", "b", "ma"], "right": "c" },
+    "3": { "left": ["a", "b", "mb"], "right": "c" },
+    "4": { "left": ["A", "B"], "right": "C" },
+    "5": { "left": ["a", "hc"], "right": "B" },
+    "6": { "left": ["b", "hc"], "right": "A" },
+    "7": { "left": ["a", "R"], "right": "A" },
+    "8": { "left": ["b", "R"], "right": "B" },
+    "9": { "left": ["a", "b", "c"], "right": "P" },
+    "10": { "left": ["a", "b", "c"], "right": "p" },
+    "11": { "left": ["a", "b", "c"], "right": "mc" },
+    "12": { "left": ["a", "ha"], "right": "S" },
+    "13": { "left": ["a", "b", "C"], "right": "S" },
+    "14": { "left": ["a", "b", "c", "p"], "right": "S" },
+    "15": { "left": ["b", "S"], "right": "hb" },
+    "16": { "left": ["S", "p"], "right": "r" }
+  },
+  "facts": [
+    "a",
+    "b",
+    "C",
+    "ma",
+    "mb",
+    "A",
+    "B",
+    "hc",
+    "R",
+    "c",
+    "ha",
+    "p",
+    "S"
+  ],
+  "next_id": 17
+}
